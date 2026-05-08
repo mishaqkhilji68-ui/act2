@@ -1,0 +1,7 @@
+set1={"green","blue"}
+set2={"yellow","red"}
+print("the original elements of the sets are:")
+print(set1)
+print(set2)
+set3=set1.intersection(set2)
+print(set3)
